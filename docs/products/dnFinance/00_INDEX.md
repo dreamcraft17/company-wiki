@@ -6,7 +6,7 @@
 **Repository / path:** `dnFinance/` · package `dnfinance`  
 **Remote:** https://github.com/dreamcraft17/dnfinance.git  
 **Owner:** Dozer · **Company:** DN Tech  
-**UpdatedAt:** 28 October 2026  
+**UpdatedAt:** 29 October 2026  
 **HEAD:** `4bd2cd2` (`main`, app repo — docs live only in wiki)  
 **Status:** MVP **demo-ready** · Langganan & Tagihan (deposit DOKU) dibangun, belum diuji di sandbox · **458** tests (448 lolos penuh 27 Okt + 10 tes billing lolos terpisah)  
 **Prod (target):** `finance.dntech.id` / `api.finance.dntech.id` — see [docs/DEPLOY-VPS.md](./docs/DEPLOY-VPS.md)
@@ -42,6 +42,7 @@ Index lengkap: [docs/00_INDEX.md](./docs/00_INDEX.md)
 | Release | [CHANGELOG.md](./docs/CHANGELOG.md) · [NEXT-PRD-BRIEF.md](./docs/NEXT-PRD-BRIEF.md) |
 | Spek V2 | [PRD/PRD-V2.md](./docs/PRD/PRD-V2.md) · [SRS-V2.md](./docs/PRD/SRS-V2.md) · [SDD-V2.md](./docs/PRD/SDD-V2.md) |
 | Spek V1 (mirror) | [docs/v1/](./docs/v1/PRD.md) |
+| QA & review | [qa/2026-10-29_api-review.md](./docs/qa/2026-10-29_api-review.md) — review desain API: 6 temuan (pembayaran tanpa cek peran/nominal, rate limit, 61 body tanpa validasi, pagination, header keamanan) beserta perbaikannya |
 
 ## Edit workflow
 
