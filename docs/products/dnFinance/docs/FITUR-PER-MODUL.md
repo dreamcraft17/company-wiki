@@ -54,7 +54,7 @@ Dibuka dari menu profil di layar Data Usaha › **Langganan & Tagihan** › pili
 ### Kunci tanggal transaksi
 
 - **Pengaturan Usaha › Pembatasan** (tanpa batas / rentang / tanggal / N hari) **ditegakkan** di semua simpan/ubah transaksi dan saat posting.
-- Tutup periode (`/company/period-close`) hanya soft lock — tidak memblokir posting GL.
+- Tutup periode (`/company/period-close` + UI Tutup Periode) **hard lock** — `periodCloseChecker` memblokir posting GL ke periode tertutup.
 
 ### Saldo awal
 
@@ -313,7 +313,7 @@ Model *job costing* lewat tiga layar:
 
 | Menu | Status | Fitur |
 |------|--------|-------|
-| e-Faktur Coretax | ⛔ | Belum terhubung ke PJAP/Coretax; arahkan ke ekspor CSV di SPT Masa PPN |
+| e-Faktur Coretax | 🟡 | Ekspor **XML Coretax** + checklist validasi Available; upload DJP/PJAP belum; CSV CTAS = legacy |
 | Kirim Faktur Pajak | 🟡 | Email massal PDF invoice ber-PPN ke pelanggan. *Belum PDF faktur pajak DJP* |
 | e-Faktur Lama | ⛔ | Belum terhubung |
 

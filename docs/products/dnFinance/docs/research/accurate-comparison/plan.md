@@ -2,9 +2,18 @@
 
 Generated: 2026-10-24 (Asia/Jakarta)
 
+## Changelog
+
+| Date | Change |
+|------|--------|
+| 2026-10-24 | Initial plan + decision pack |
+| 2026-11-20 | Refresh: re-fetch Accurate harga/fitur; code audit bank/FA; delta + new decision; F4 |
+
 ## Decision
 
 Determine where dnFinance can win against Accurate Online for Indonesian SMEs, which gaps are production-critical, and which features should not be copied blindly.
+
+**2026-11-20 reframed decision:** Are we ready to compete head-to-head with Accurate.id *now*, or only via a narrower wedge?
 
 ## Hypotheses
 

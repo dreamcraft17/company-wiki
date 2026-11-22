@@ -1,7 +1,8 @@
-# dnFinance — Implementation Status (V2)
+# dnFinance — Implementation Status (V2+)
 
-> Terakhir diperbarui: **2 August 2026**  
-> Referensi: PRD/SRS/SDD **V2.0** (+ V1 MVP baseline)  
+> **Author:** Dozer  
+> Terakhir diperbarui: **22 November 2026**  
+> Referensi: PRD/SRS/SDD **V2.0** + finance-core hardening  
 > Owner: Dozer · DN Tech · Local: `dnFinance/`
 
 ## Ringkasan
@@ -9,11 +10,13 @@
 | Phase | Target | Status |
 |-------|--------|--------|
 | V1 MVP | COA, GL, AR/AP, inventory, tax, reports, demo | **Done (~92%)** |
-| V2 P0 — Production stack | Postgres, Gmail, Bull, Redis, CI, 50+ tests | **~78%** |
+| V2 P0 — Production stack | Postgres, Gmail, Bull, Redis, CI, 50+ tests | **~78%** (conditional infra) |
 | V2 P1 — Features | JE approval, email tokens, scheduler, departments | **Done** |
+| Finance-core 100% wave | Period hard lock + UI, AP/AR partial + void, bank create-GL UI, FA month-end + fiscal-diff, journal reject | **Done (logic)** |
+| Wave A/B/C (Nov 20) | PG module mirror bank/FA, Coretax XML + checklist, unrealized FX, bank CSV aliases, owner pulse | **Done (logic)** |
 | V2 P2 — Optimization | Report cache, GCS, Datadog APM | **Roadmap** |
 
-**Overall V2 readiness:** ~78% — demo + staging-ready dengan optional infra; full production butuh `DATABASE_URL`, `REDIS_URL`, Gmail, GCP secrets.
+**Overall:** Finance **logic** jauh di atas MVP; **ops trust** (normalized DB semua modul, live bank/tax) masih gap. Lihat [FEATURE-CATALOG.md](./FEATURE-CATALOG.md).
 
 ## Matriks vs spek V2
 

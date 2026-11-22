@@ -1,31 +1,33 @@
 # dnFinance — current implementation (PRD baseline)
 
 > **Author:** Dozer  
-> **Date:** 2026-10-27
+> **Date:** 2026-11-22
 
 | Field | Value |
 |-------|--------|
-| Snapshot date | October 27, 2026 |
-| HEAD | `4bd2cd2` (`main`) — product docs SSOT: this wiki folder |
-| Updated at | October 27, 2026 |
-| Tests | **458** (Jest, `npm run test`): 448 passed in full run Oct 27 + 10 billing specs passed separately |
+| Snapshot date | November 22, 2026 |
+| HEAD | `758246e` (`main`) — product docs SSOT: this wiki folder; wave code may still be local |
+| Updated at | November 22, 2026 |
+| Tests | Last verified **458** (27 Okt: 448 + 10 billing). Re-run `npm test` after finance-core + Wave A/B/C |
 | Product | Multi-tenant cloud accounting — semua jenis & skala bisnis di Indonesia |
 | Stack | NestJS 11 + React 19/Vite · monorepo `dnfinance` |
-| Persistence | JSON file store dev · optional Postgres JSONB snapshot |
-| Status | MVP ~92% features · V2 production hardening ~78% · **demo-ready** |
+| Persistence | JSON file store · optional Postgres `app_snapshots` + **`module_snapshots`** (bank/FA) |
+| Status | Finance-core **100% (logic)** + Wave A/B/C · MVP **demo-ready** · pilot checklist: [PILOT-READY](./docs/PILOT-READY.md) |
 
 ## Shipped (product)
 
-- COA templates (5 industries), journal/GL, AR/AP, inventory, tax (PPN/PPh), reports, e-Faktur CSV export
+- COA templates (5 industries), journal/GL, AR/AP, inventory, tax (PPN/PPh), reports, e-Faktur CSV + **Coretax XML** (+ checklist)
+- Period hard lock · AP/AR partial + void · bank CSV reconcile + create-GL · FA month-end + fiscal-diff
+- Unrealized FX on month-end (+ optional period lock) · bank statement header aliases · owner dashboard pulse
 - Bill & journal approval (UI + email token), scheduled reports, departments on P&L
 - Demo tenant seed · Swagger `/api/docs`
-- Langganan & Tagihan (Oct 27): deposit top-up via DOKU Checkout (`TRXDNFINANCE-…`), monthly invoices paid from deposit, extra user slots, billing profile — not yet tested against DOKU sandbox (see [FITUR-PER-MODUL](./docs/FITUR-PER-MODUL.md))
-- UI: unified module pages (header, tabs, badges, stat cards) — per recent app commits
+- Langganan & Tagihan: deposit DOKU Checkout — sandbox verify still open (see [FITUR-PER-MODUL](./docs/FITUR-PER-MODUL.md))
 
 ## Production gates (open)
 
 - Managed PostgreSQL + Redis + Gmail + GCP staging secrets for full V2 stack
-- Relational schema runtime (SQL migrations = reference only)
+- Normalized relational tables for all modules (still JSONB blobs)
+- Live bank H2H / DJP PJAP upload / POS — out of pilot scope
 
 ## Docs SSOT
 

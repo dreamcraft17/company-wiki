@@ -1,16 +1,24 @@
 # Product Documentation Index
 
 > **Author:** Dozer  
-> **Date:** 2026-09-27
+> **Date:** 2026-11-22
 
-**Document Version**: 1.21
-**Last Updated**: October 25, 2026
+**Document Version**: 1.23
+**Last Updated**: November 22, 2026
 **Status**: Published
 **Owner**: Dozer (CEO + Tech Lead + PM)
 
 ---
 
-Semua dokumentasi produk DN Tech dikelompokkan per produk di folder ini.
+Semua dokumentasi produk DN Tech dikelompokkan per produk di folder ini. Halaman ini adalah **directory dan status snapshot**, bukan pengganti dokumentasi teknis tiap produk.
+
+### Cara membaca index ini
+
+1. Mulai dari `00_INDEX.md` atau `README.md` pada folder produk.
+2. Ikuti dokumen yang ditandai sebagai **SSOT** bila ada perbedaan antara app repo dan wiki.
+3. Anggap status, commit, dan jumlah test sebagai snapshot saat sinkronisasi terakhir—cek dokumen produk untuk kondisi terbaru.
+
+> **Aturan SSOT:** jangan menyalin PRD, SRS, atau status implementasi ke index ini. Simpan detailnya di folder produk dan tautkan dari sini.
 
 ### Leadership & ownership (DN Tech internal)
 
@@ -29,11 +37,11 @@ Posisi CTO / VP Product (formal) / Head of Design / COO masih **vacant** — fun
 
 | Product | Folder | Docs | Status | Repository |
 |---------|--------|------|--------|------------|
-| **DN Tech Compro** | [dntech/](./dntech/00_INDEX.md) | **79** markdown | Production + **relaunch** · **v0.10.0** · HEAD `95ca50e` · blog AI Gemini teks + OpenAI cover | `dntech` |
+| **DN Tech Compro** | [dntech/](./dntech/00_INDEX.md) | Index + product docs | Production + **relaunch** · **v0.10.0** · HEAD `95ca50e` · blog AI Gemini teks + OpenAI cover | `dntech` |
 | **dnPeople HRIS** | [dnPeople/](./dnPeople/00_INDEX.md) | Living + PRD v15 + **v1.1.2** + **GTM eng shipped** + DOKU PG + plan catalog + **web traffic** + assistant (Gemini) | Production · **GTM motion live** · **v16+ frozen** · HEAD `208fde2` · **223/223** tests · ops gates Conditional | `dnpeople` |
 | **dnCore (ERP)** | [dnpeople-erp/](./dnpeople-erp/00_INDEX.md) | PRD/SDD/SRS + refactor + deployment | Express + Remix · PM2/Nginx · 408/88 | `ERP` |
 | **dnShop Finance** | [dnShopee/](./dnShopee/00_INDEX.md) | Living + SOPI + **v2.2** PRD/SRS/SDD + changelog + review bundle | **v2.2.1** shipped · next **v3.0** · app `576021c` | `dnShopee` |
-| **dnAccounting** | [dnFinance/](./dnFinance/00_INDEX.md) | **SSOT wiki** · docs + Accurate research + PRD V2 (app repo: README only) | MVP demo-ready · **224/224** tests | `dnFinance` |
+| **dnAccounting** | [dnFinance/](./dnFinance/00_INDEX.md) | **SSOT wiki** · [README](./dnFinance/README.md) · finance-core + Wave A/B/C · [PILOT-READY](./dnFinance/docs/PILOT-READY.md) · Accurate research Nov 20 | Finance-core **100% (logic)** · pilot-ready checklist · last verified **458** tests | `dnFinance` |
 | **DuaVulnScanner** | [dvs/](./dvs/00_INDEX.md) | PRD/SRS/SDD + MVP scaffold | Week 1 scaffold · passive scanner | `dvs` |
 | **DOVA** | [dova/](./dova/00_INDEX.md) | Full docs + PRD/SRS/SDD + **All-features** (101) + QA/release audit + **Bundle Feature PRD/SDD** | **v0.5.4** production live (app `f10c79f`) · DOVA AI widget UX fix · bundles on `stg` (`5ce09c4`) · [dova.dntech.id](https://dova.dntech.id) | `dova` + **`dova-comp-wiki`** |
 | **Nearwork (NextWork)** | [nearwork/](./nearwork/00_INDEX.md) | Living + **BUSINESS-MODEL** + **FEATURE-CATALOG** | **V2 + v2.1 DoD Done** · PSP GA Conditional · HEAD `3983ddf` | `nextwork` |
@@ -41,12 +49,19 @@ Posisi CTO / VP Product (formal) / Head of Design / COO masih **vacant** — fun
 | **Trusted Jurist (TJ)** | [tj/](./tj/00_INDEX.md) | **17** markdown | Go-live readiness | `tj` |
 | **Propose (Entro LY)** | [propose/](./propose/00_INDEX.md) | 1 DOCX | Proposal | `propose` |
 | **Porto** (personal) | [porto/](./porto/00_INDEX.md) | Pointer only | Personal portfolio · Studio Ledger UI · **SSOT `private-wiki/porto/`** | `porto` |
-| **PacaRent** | [pacarent/](./pacarent/00_INDEX.md) | **20+** markdown | MVP testing · UI v3 · **membership mock** · API VPS + Vercel · HEAD `ca1769e` | `pacarent` |
+| **PacaRent** | [pacarent/](./pacarent/00_INDEX.md) | Index + product docs | MVP testing · UI v3 · **membership mock** · API VPS + Vercel · HEAD `ca1769e` | `pacarent` |
 
-**Total: markdown docs across products + 1 DOCX + archives**
+**Catatan:** jumlah file markdown sengaja tidak dipelihara di index ini karena berubah setiap kali dokumentasi produk disinkronkan. Gunakan folder produk atau `find` untuk hitungan aktual.
 
 ---
 
+## Recent sync notes
+
+Catatan berikut adalah perubahan dokumentasi yang paling relevan. Riwayat lama tetap dipertahankan di bawah untuk konteks.
+
+| Product | Sync | Change |
+|---------|------|--------|
+| **dnAccounting** | app `758246e` + local wave / wiki sync 2026-11-22 | **Finance-core 100% + Wave A/B/C** — period lock, AP/AR void, bank create-GL, FA fiscal-diff, PG `module_snapshots`, Coretax XML + checklist, unrealized FX · [PILOT-READY](./dnFinance/docs/PILOT-READY.md) · [FEATURE-CATALOG](./dnFinance/docs/FEATURE-CATALOG.md) · Accurate [2026-11-20 decision](./dnFinance/docs/research/accurate-comparison/2026-11-20_decision.md) · tests last verified **458** (re-run after wave) |
 | **dnAccounting** | app `3dfb2d1` / wiki sync 2026-10-25 | **SSOT wiki** — living docs in [dnFinance/docs/](./dnFinance/docs/00_INDEX.md) + V1 `docs/v1/` · [FITUR-LENGKAP](./dnFinance/docs/FITUR-LENGKAP.md) · Accurate research · **224/224** tests |
 | **PacaRent** | app `ca1769e` / wiki sync 2026-10-18 | **UI v3 + membership (mock)** — Plus/Pro/Pendamping Pro · `/membership` · tier cap booking · [MONETIZATION](./pacarent/docs/MONETIZATION-SUBSCRIPTION.md) · [membership research](./pacarent/docs/research/dating-app-membership-patterns-2026-10-17.md) |
 | **PacaRent** | app `8bda7c9` / wiki sync 2026-10-14 | Hybrid prod testing — VPS API + Vercel · `git pull` auto-deploy · visitor GPS filter |
@@ -91,9 +106,9 @@ Posisi CTO / VP Product (formal) / Head of Design / COO masih **vacant** — fun
 
 ---
 
-## Navigasi Cepat
+## Navigasi cepat
 
-### By Document Type
+### Berdasarkan tipe dokumen
 
 | Type | Lokasi |
 |------|--------|
@@ -104,7 +119,7 @@ Posisi CTO / VP Product (formal) / Head of Design / COO masih **vacant** — fun
 | Deployment | `*DEPLOYMENT*`, `*deploy*` |
 | Project Status | `*STATUS*`, `*audit*`, `DESIGN_*`, `design_audit*` |
 
-### Summary Docs (Wiki Root)
+### Ringkasan produk (wiki root)
 
 Dokumen ringkasan per produk ada di folder `products/`:
 
@@ -117,7 +132,7 @@ Dokumen ringkasan per produk ada di folder `products/`:
 
 ---
 
-## Struktur Folder
+## Struktur folder
 
 ```
 docs/products/
@@ -126,11 +141,11 @@ docs/products/
 ├── dnPeople/                  # dnPeople HRIS (Express + Next.js)
 ├── dnpeople-erp/              # dnCore ERP (Express + Remix) — path legacy; brand dnCore
 ├── dnShopee/                  # dnShop Finance (Shopee seller + pembukuan) — v2.2.1
-├── dnFinance/                 # dnAccounting — wiki SSOT (app repo README + code only)
+├── dnFinance/                 # dnAccounting — wiki SSOT + Accurate comparison
 ├── aca/                       # Catat Duit — stub → private-wiki/aca/
 ├── porto/                     # Personal portfolio — stub → private-wiki/porto/
 ├── dvs/                       # DuaVulnScanner (pentest platform)
-├── dova/                      # DOVA marketplace — full docs + PRD (MVP → ops launch)
+├── dova/                      # DOVA marketplace — full docs + PRD (MVP → operations launch)
 ├── nearwork/                  # Nearwork Platform
 ├── threads-automation/        # Threads Automation Tool
 ├── tj/                        # Trusted Jurist Law Firm website
@@ -144,7 +159,7 @@ images/                        # Logo & assets per produk
 
 ---
 
-## 📄 Related Documents
+## Dokumen terkait
 
 - [Company Wiki Index](../01_README.md)
 - [Product Portfolio](../08_PRODUCTS.md)
@@ -152,4 +167,4 @@ images/                        # Logo & assets per produk
 
 ---
 
-*Last Updated: October 25, 2026*
+*Last Updated: October 27, 2026*

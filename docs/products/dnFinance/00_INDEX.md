@@ -1,14 +1,14 @@
 # dnFinance — Documentation Index
 
-> **Author:** Dozer · **Date:** 2026-10-25
+> **Author:** Dozer · **Date:** 2026-11-22
 
 **Product:** dnFinance — cloud accounting SaaS for Indonesian businesses of every type and size (positioning vs Accurate/Jurnal)  
 **Repository / path:** `dnFinance/` · package `dnfinance`  
 **Remote:** https://github.com/dreamcraft17/dnfinance.git  
 **Owner:** Dozer · **Company:** DN Tech  
-**UpdatedAt:** 29 October 2026  
-**HEAD:** `4bd2cd2` (`main`, app repo — docs live only in wiki)  
-**Status:** MVP **demo-ready** · Langganan & Tagihan (deposit DOKU) dibangun, belum diuji di sandbox · **458** tests (448 lolos penuh 27 Okt + 10 tes billing lolos terpisah)  
+**UpdatedAt:** 22 November 2026  
+**HEAD:** `758246e` (`main`, app repo — docs live only in wiki; finance-core + Wave A/B/C may be uncommitted locally)  
+**Status:** MVP **demo-ready** · **finance-core 100% (logic)** + Wave A/B/C · [PILOT-READY](./docs/PILOT-READY.md) · last verified tests **458** (27 Okt; re-run `npm test` after wave)  
 **Prod (target):** `finance.dntech.id` / `api.finance.dntech.id` — see [docs/DEPLOY-VPS.md](./docs/DEPLOY-VPS.md)
 
 > **SSOT:** folder ini — repo app `dnFinance/` hanya berisi **README.md** + kode.  
@@ -26,8 +26,10 @@
 | Harga, paket & pembayaran | [docs/Rancangan_Harga_dan_Paket_dnFinance.md](./docs/Rancangan_Harga_dan_Paket_dnFinance.md) (hipotesis harga + billing deposit DOKU) |
 | Snapshot repo & git | [docs/REPO-SNAPSHOT.md](./docs/REPO-SNAPSHOT.md) |
 | Status vs spek V2 | [docs/IMPLEMENTATION-STATUS.md](./docs/IMPLEMENTATION-STATUS.md) |
+| Pilot-ready checklist | [docs/PILOT-READY.md](./docs/PILOT-READY.md) |
+| Feature catalog (post-wave) | [docs/FEATURE-CATALOG.md](./docs/FEATURE-CATALOG.md) |
 | Demo / BD | [docs/USER-GUIDE.md](./docs/USER-GUIDE.md) · [docs/DEMO-ACCOUNTS.md](./docs/DEMO-ACCOUNTS.md) |
-| Accurate comparison research | [docs/research/accurate-comparison/](./docs/research/accurate-comparison/plan.md) |
+| Accurate comparison research | [docs/research/accurate-comparison/](./docs/research/accurate-comparison/plan.md) · [2026-11-20 decision](./docs/research/accurate-comparison/2026-11-20_decision.md) |
 | PRD baseline (curated) | [current-implementation.md](./current-implementation.md) |
 
 ## Living docs (`docs/`)

@@ -4,9 +4,9 @@
 **Company:** DN Tech (PT. Dozer Napitupulu Technology)  
 **Product / package:** dnFinance (`dnfinance`)  
 **Local path:** `dnFinance/`  
-**UpdatedAt:** 25 October 2026  
-**SSOT:** `company-wiki/docs/products/dnFinance/` · App repo: README only · **224** tests  
-**Status:** **V2 Phase 2** — production hardening (~78% ready) · MVP demo-ready  
+**UpdatedAt:** 22 November 2026  
+**SSOT:** `company-wiki/docs/products/dnFinance/` · App repo: README only · last verified **458** tests (27 Okt; re-run after wave)  
+**Status:** **finance-core 100% (logic)** + Wave A/B/C · MVP demo-ready · [PILOT-READY](./PILOT-READY.md) · ops/infra still Conditional  
 **Spec baseline:** PRD/SRS/SDD **V2.0** (+ V1.0 MVP baseline)
 
 ### Mulai di sini
@@ -17,6 +17,7 @@
 | **Dev / engineer** | [CURRENT-IMPLEMENTATION.md](./CURRENT-IMPLEMENTATION.md) · [ARCHITECTURE.md](./ARCHITECTURE.md) |
 | **PM / BA / onboarding tim** | [FITUR-LENGKAP.md](./FITUR-LENGKAP.md) |
 | **Status vs spek** | [IMPLEMENTATION-STATUS.md](./IMPLEMENTATION-STATUS.md) |
+| **Pilot-ready** | [PILOT-READY.md](./PILOT-READY.md) |
 | **Isi git + fitur + keadaan hari ini** | [REPO-SNAPSHOT.md](./REPO-SNAPSHOT.md) |
 | **Deploy staging** | [DEPLOY.md](./DEPLOY.md) |
 | **Deploy VPS (Nginx + PM2)** | [DEPLOY-VPS.md](./DEPLOY-VPS.md) |
@@ -52,6 +53,14 @@
 | [v1/SDD.md](./v1/SDD.md) | SDD MVP |
 | [v1/STATUS.md](./v1/STATUS.md) | Status MVP (~92%) |
 
+### Riset kompetitor
+
+| File | Deskripsi |
+|------|-----------|
+| [research/accurate-comparison/2026-11-20_decision.md](./research/accurate-comparison/2026-11-20_decision.md) | Keputusan: siap vs Accurate.id? (refresh) |
+| [research/accurate-comparison/2026-11-20_decision.docx](./research/accurate-comparison/2026-11-20_decision.docx) | Versi DOCX shareable |
+| [research/accurate-comparison/diffs/2026-11-20_delta.md](./research/accurate-comparison/diffs/2026-11-20_delta.md) | Delta vs pack Oct 2026 |
+
 ## Quick links
 
 | | |
@@ -60,5 +69,5 @@
 | Demo script (root) | [../../DEMO.md](../../DEMO.md) |
 | Frontend | `apps/frontend/` (Vite :5173) |
 | Backend | `apps/backend/` (NestJS :3000) |
-| Tests | `npm run test` (**224** tests) |
+| Tests | `npm run test` (last indexed **458**; re-verify after Wave A/B/C) |
 | Remote | https://github.com/dreamcraft17/dnfinance.git |

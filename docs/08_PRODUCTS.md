@@ -302,12 +302,12 @@ DN Tech Products
 | Nama | dnFinance (package `dnfinance`) |
 | Brand | DN Tech first-party |
 | Owner | Dozer (CEO + Tech Lead + PM) |
-| Status | MVP **demo-ready** · V2 production hardening **~78%** · **224/224** tests |
+| Status | MVP **demo-ready** · finance-core **100% (logic)** + Wave A/B/C · [PILOT-READY](./products/dnFinance/docs/PILOT-READY.md) · last verified **458** tests |
 | Target | UKM Indonesia — positioning vs Accurate (see research pack) |
 | Stack | NestJS 11 + React 19/Vite · monorepo |
 | Repository | `dnFinance` · https://github.com/dreamcraft17/dnfinance |
 | Docs | [→](./products/dnFinance/00_INDEX.md) |
-| UpdatedAt | October 25, 2026 |
+| UpdatedAt | November 22, 2026 |
 
 ### Dokumentasi
 
@@ -316,7 +316,9 @@ DN Tech Products
 | Index | [dnFinance/00_INDEX.md](./products/dnFinance/00_INDEX.md) |
 | Fitur lengkap | [FITUR-LENGKAP.md](./products/dnFinance/docs/FITUR-LENGKAP.md) |
 | Repo snapshot | [REPO-SNAPSHOT.md](./products/dnFinance/docs/REPO-SNAPSHOT.md) |
-| Accurate research | [research/accurate-comparison/](./products/dnFinance/docs/research/accurate-comparison/plan.md) |
+| Accurate research | [research/accurate-comparison/](./products/dnFinance/docs/research/accurate-comparison/plan.md) · [2026-11-20 decision](./products/dnFinance/docs/research/accurate-comparison/2026-11-20_decision.md) |
+| Pilot-ready | [PILOT-READY.md](./products/dnFinance/docs/PILOT-READY.md) |
+| Feature catalog | [FEATURE-CATALOG.md](./products/dnFinance/docs/FEATURE-CATALOG.md) |
 | PRD V2 | [PRD/PRD-V2.md](./products/dnFinance/docs/PRD/PRD-V2.md) |
 
 ---

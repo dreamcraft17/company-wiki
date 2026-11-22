@@ -1,102 +1,65 @@
-# dnFinance — Feature Catalog (V2)
+# dnFinance — Feature Catalog (production finance core)
 
-**Owner:** Dozer · **Company:** DN Tech  
-**UpdatedAt:** 2 August 2026  
-**Spec:** PRD/SRS/SDD V2.0  
-**Path:** `dnFinance/`
+> **Author:** Dozer  
+> **UpdatedAt:** 2026-11-22  
+> **Spec:** PRD/SRS/SDD V2 + post-V2 finance modules in `dnFinance/`  
+> **Note:** Replaces stale 2 Aug 2026 snapshot. Status reflects **code**, not marketing claims vs Accurate.
 
 ## Cara membaca
 
 | Status | Arti |
 |--------|------|
-| **Available** | Ada di UI/API codebase |
-| **Conditional** | Ada, tapi butuh env (Postgres/Redis/Gmail) |
-| **Roadmap** | Belum produk; jangan dijual sebagai existing |
+| **Available** | Ada di UI/API + dipakai production-path |
+| **Conditional** | Ada, butuh env (Postgres/Redis/Gmail) |
+| **Partial** | Kerja, dengan batasan yang disebut |
+| **Stub / Roadmap** | UI shell atau belum; jangan dijual |
 
-## 1. Identity & multi-tenant
+## Finance core (target 100% wave — Nov 2026)
 
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Register company + industry | `/register`, `POST /auth/register` | Available |
-| Login / refresh / logout | `/login`, `/auth/*` | Available |
-| RBAC (admin, accountant, manager, viewer) | Nav + API guards | Available |
-| Tier user limits | `POST /admin/users` | Available |
-| Demo tenant seed | `/demo`, login shortcut | Available |
+| Area | Status | Catatan |
+|------|--------|---------|
+| COA + industry templates | Available | |
+| Journal draft / post / approval | Available | Reject via email token **Available** |
+| GL + trial balance / P&L / BS / CF | Available | |
+| Period close hard lock | Available | `periodCloseChecker` blocks `postLedgerEntry` / `postGl` / `postJournal` |
+| Proses akhir bulan | Available | FX rates + FA depreciation + **unrealized FX**; optional **kunci periode** on save |
+| Tutup periode (hard lock) | Available | UI `/company?tab=tutup-periode` + API close/reopen |
+| AR invoice + partial payment | Available | Void payment: `POST /invoices/:id/payments/:paymentId/void` |
+| AP bill + **partial payment** | Available | Status `partially_paid`; void via `POST /purchasing/bill-payments/:id/void` |
+| Bill/journal email approval | Available | |
+| Bank CSV import + auto/manual match | Available | |
+| Bank create GL from unmatched | Available | API + Rekonsiliasi UI **Buat Jurnal** |
+| Live bank feed (SmartLink API) | Stub | Metadata Jenis Internet Banking only |
+| Fixed assets + GL depreciation | Available | Fiscal schedule + monthly cron + month-end/tutup buku hook |
+| Perbedaan penyusutan (komersial vs fiskal) | Available | `GET /fixed-assets/fiscal-difference` + report screen |
+| Cash vouchers (KK/KM/TB) | Available | Deferral / penangguhan masih Partial |
+| Warehouse / opname / transfer | Available | |
+| Tax CSV e-Faktur CTAS | Partial | **Legacy** flat CSV; prefer XML |
+| Tax Coretax XML + checklist | Available | `GET /tax/efaktur-coretax/export` + `/checklist` (schema pin; no PJAP upload) |
+| SPT PPN / PPh helpers | Partial | Aggregation/export; PJAP connect stub |
+| Unrealized FX (month-end) | Available | Revaluasi AR/AP + reverse periode lalu di Proses Akhir Bulan |
+| Owner pulse (dashboard) | Available | cash, overdue AR, open AP, `period_locked` |
+| Reports launcher | Partial | Core tiles routed (incl. perbedaan penyusutan); many Accurate-parity tiles still disabled |
+| Manufacturing / POS / e-commerce | Stub / Partial | Job-order light; POS/marketplace imports not available |
+| Persistence | Partial | Core + **bank/FA module blobs** mirrored to Postgres (`module_snapshots`) when `DATABASE_URL` set |
 
-## 2. Chart of Accounts
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| 5 industry templates | `/accounts/templates` | Available |
-| Manual account CRUD | `/accounts` | Available |
-| Department tag on account | Accounts page | Available |
-| Import COA CSV | `/accounts/import` | Available |
-| Import opening balances | `/import/opening-balances` | Available |
-
-## 3. General Ledger & Journal
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Multi-line journal draft | `/journal` | Available |
-| Post balanced entry | `POST /journal-entries/:id/post` | Available |
-| Journal approval workflow | Submit → approve → post | Available |
-| Recurring templates | `/recurring-templates` | Available |
-| GL transaction list | `/general-ledger` | Available |
-| Auto-posting (invoice, bill, stock) | Internal `postGl()` | Available |
-
-## 4. Accounts Receivable
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Customer master + import CSV | `/customers`, `/import/customers` | Available |
-| Invoice + PPN 11% | `/invoices` | Available |
-| Send invoice + email + GL | `POST /invoices/:id/send` | Available |
-| Partial payment | `POST /invoices/:id/payments` | Available |
-| AR aging + overdue reminders | `/reports/ar-aging` | Available |
-| Invoice PDF | `GET /invoices/:id/pdf` | Available |
-| Batch invoices | `POST /invoices/batch` | Available |
-
-## 5. Accounts Payable
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Vendor master + import CSV | `/vendors`, `/import/vendors` | Available |
-| Bill + PPh 23 + PPN input | `/bills` | Available |
-| Multi-step approval (UI) | Bills page + `/approvals/*` | Available |
-| Email approval token (24h) | `/approve/:token` | Available |
-| Mark paid + schedule payment | `/bills/:id/mark-paid` | Available |
-| AP aging + forecast | `/reports/ap-aging`, `/reports/ap-forecast` | Available |
-
-## 6. Inventory
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Item master | `/items` | Available |
-| Stock in / out | `/stock-movements` | Available |
-| Valuation report | `/reports/inventory-valuation` | Available |
-| Low stock alert (email) | On stock movement | Conditional |
-| FIFO costing | — | Roadmap |
-
-## 7. Reports & tax
-
-| Fitur | Surface | Status |
-|-------|---------|--------|
-| Trial balance, P&L, BS, CF | `/reports` | Available |
-| P&L by department | `?department=` param | Available |
-| Tax summary + compliance checklist | `/reports/tax-summary` | Available |
-| Budget vs actual | `/reports/budget-vs-actual` | Available |
-| e-Faktur CSV + GL CSV export | `/reports/export/*` | Available |
-| Scheduled report emails | Reports page + cron | Conditional |
-| Report Redis cache (5 min) | Cache service | Roadmap |
-
-## 8. Infrastructure (V2)
+## Identity & multi-tenant
 
 | Fitur | Status |
 |-------|--------|
-| PostgreSQL JSONB snapshot | Conditional |
-| Bull email/PDF queue | Conditional |
-| Redis cache | Conditional |
-| Winston → Datadog | Conditional |
-| Rate limit 100 req/min | Available |
-| GitHub Actions staging deploy | Conditional |
-| Cloud Storage PDFs | Roadmap |
+| Register / login / RBAC | Available |
+| Tier user limits | Available |
+| Demo tenant seed | Available |
+
+## Out of scope for “finance 100%” claim
+
+- Live SmartLink e-Banking / e-Payment / VA
+- Live SmartLink Tax / DJP upload
+- Accurate POS / marketplace OAuth
+- Full manufacturing MRP
+- Normalized relational Postgres for every module store
+
+## Related
+
+- Decision pack: [research/accurate-comparison/2026-11-20_decision.md](./research/accurate-comparison/2026-11-20_decision.md)
+- Implementation status: [IMPLEMENTATION-STATUS.md](./IMPLEMENTATION-STATUS.md)
