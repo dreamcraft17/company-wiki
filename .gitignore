@@ -54,3 +54,6 @@ secrets/
 # Backup files
 *.bak
 *.backup
+
+# handoff Claude per repo (lokal)
+.claude/rules/handoff.md
