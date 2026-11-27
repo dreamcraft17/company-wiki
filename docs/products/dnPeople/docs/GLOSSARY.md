@@ -18,6 +18,7 @@ This is the canonical terminology reference for dnPeople documentation. Feature,
 | Custody (payroll) | Holding or controlling employee wage funds. **Out of scope** for dnPeople — see [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md). |
 | Disbursement (payroll) | Paying salary into employee bank accounts via the vendor. **Out of scope** for dnPeople. |
 | DOKU | Default payment provider for **tenant subscription** billing (not employee salary payout). |
+| Early Release | Soft-launch program: akses unlimited gratis + feedback berkala (istilah publik; bukan jargon internal). |
 | EWA | Earned Wage Access / “gaji di depan”. **Frozen** until trust-boundary gates. |
 | Evidence (payroll) | Audit trail / checklist / timeline proving who changed what before payroll finalize. |
 | HR | Human Resources; the organizational function and the dnPeople role that manages employee operations within its permitted scope. |

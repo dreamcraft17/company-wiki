@@ -154,7 +154,7 @@ Satu halaman **list fitur** buat cepat lihat “dnPeople bisa apa aja”. Detail
 - Beta signup & lead API
 - Checklist bukti payroll `/resources/payroll-evidence-checklist`
 - Template industri *(mis. retail/F&B multi-outlet — beta)*
-- Early release / design partner flow
+- Early release / early customer flow
 - Admin: north-star analytics, marketing leads, web traffic, assistant quality
 
 ---

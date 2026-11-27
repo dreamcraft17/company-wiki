@@ -2,7 +2,7 @@
 
 ## Thesis
 
-ICP marketing masih list 6 vertikal; sales energy harus **satu segmen** sampai 2 design partner.
+ICP marketing masih list 6 vertikal; sales energy harus **satu segmen** sampai 2 early customers.
 
 ## Evidence
 

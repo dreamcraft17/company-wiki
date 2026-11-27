@@ -7,11 +7,11 @@
 
 **Pertanyaan asli:** "Apakah dnPeople produk yang salah? Belum ada klien."
 
-**Keputusan di balik pertanyaan:** Dapatkan bukti pasar (design partner / paying pilot) sebelum menambah modul v16+.
+**Keputusan di balik pertanyaan:** Dapatkan bukti pasar (early customer / paying pilot) sebelum menambah modul v16+.
 
 **Hipotesis (falsifiable):**
 
-1. **H1 — Produk category salah:** SME Indonesia tidak butuh HRIS baru; pasar sudah jenuh Talenta/Gadjian → *refute jika 3+ design partner retail/F&B setuju pain wedge kita.*
+1. **H1 — Produk category salah:** SME Indonesia tidak butuh HRIS baru; pasar sudah jenuh Talenta/Gadjian → *refute jika 3+ early customers retail/F&B setuju pain wedge kita.*
 2. **H2 — Produk scope salah:** Breadth HRIS (129 model) bukan wedge; buyer butuh "HRIS lengkap" → *refute jika pilot menang lewat workflow audit + payroll review, bukan demo modul.*
 3. **H3 — GTM salah (prioritas):** Zero klien karena tidak ada founder-led outbound, ICP terlalu luas, dan CTA hanya form email → *confirm jika 90 hari outbound + WhatsApp audit menghasilkan pipeline.*
 4. **H4 — Harga/posisi:** Rp10–20k/karyawan undercut tapi tanpa trust proof tidak cukup vs incumbent → *test dengan 2 pilot berbayar STARTER/PRO.*
@@ -33,7 +33,7 @@
 
 ## Stop criteria
 
-- 2 design partner retail/F&B onboarded **or**
+- 2 early customers retail/F&B onboarded **or**
 - 30 workflow audits completed with go/no-go log **or**
 - Explicit kill/pivot decision documented.
 

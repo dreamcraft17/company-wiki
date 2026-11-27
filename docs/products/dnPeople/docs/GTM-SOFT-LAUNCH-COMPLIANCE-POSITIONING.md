@@ -2,7 +2,7 @@
 
 > **Author:** Dozer  
 > **Date:** 2026-11-27  
-> **Status:** Active — design partner phase · **Positioning locked** setelah review Talenta incident Nov 2026
+> **Status:** Active — soft launch · **Positioning locked** setelah review Talenta incident Nov 2026
 
 ## Positioning (locked)
 
@@ -25,7 +25,7 @@ Bukan “HRIS termurah”, bukan “AI paling banyak”, bukan “kami cairkan g
 
 | URL | Purpose |
 |-----|---------|
-| `/welcome#compliance` | Section compliance + design partner honesty |
+| `/welcome#compliance` | Section compliance + soft-launch honesty |
 | `/resources` | Hub lead magnet + tools |
 | `/resources/regulation-tracker` | Coretax, DTP, BPJS cap, PP 33/2026 + status produk |
 | `/tools/bpjs-calculator` | Estimasi iuran (client-side) |
@@ -40,11 +40,11 @@ Bukan “HRIS termurah”, bukan “AI paling banyak”, bukan “kami cairkan g
 - **Frozen:** Disbursement & EWA (≥12 bulan / sampai gate trust boundary).
 - **Partial:** Parameter BPJS cap — update setelah rilis; PDP/DPA policy live, DPIA workflow 2027.
 
-## Design partner offer
+## Soft launch offer
 
 - Early Release unlimited gratis + workflow audit 30 menit (evidence exhibit, bukan module tour).
 - Target go-live **7 hari kerja** (scope standar).
-- Quota terbatas — transparansi design-partner phase di banner.
+- Jujur soal scope payroll (hitung / preview / payslip; transfer di bank customer).
 - Jangan jual “pindah dari Talenta 48 jam, gaji aman di kami”.
 
 ## Next product bets (post first partner)

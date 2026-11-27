@@ -6,7 +6,7 @@
 
 ## Bottom line
 
-Stop treating dnPeople seperti produk matang. Treat sebagai **design partner program** untuk **retail/F&B multi-outlet (50–300 karyawan)** dengan satu demo workflow: **aturan pusat → override cabang → approval → payroll preview → evidence → payslip/export** (customer bayar via bank sendiri).
+Stop treating dnPeople seperti produk matang. Treat sebagai **soft-launch / Early Release** untuk **retail/F&B multi-outlet (50–300 karyawan)** dengan satu demo workflow: **aturan pusat → override cabang → approval → payroll preview → evidence → payslip/export** (customer bayar via bank sendiri).
 
 **Positioning locked:** Evidence + preview + multi-lokasi + hitung + payslip — **bukan** custody / disbursement / EWA.
 
@@ -37,7 +37,7 @@ Instrument di **`/admin/analytics/north-star`** (+ export manual dari tabel ming
 
 | Task | Target |
 |------|--------|
-| 2 design partners | STARTER/PRO, paid or nominal after early release |
+| 2 early customers | STARTER/PRO, paid or nominal after early release |
 | Payroll proof pack | Screenshot + export + signed checklist |
 | 1 case study draft | Even anonymous "Outlet chain, 120 HC" |
 

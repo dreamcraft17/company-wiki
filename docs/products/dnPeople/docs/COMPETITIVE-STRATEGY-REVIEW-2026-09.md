@@ -130,7 +130,7 @@ Scores are directional, 1–5, based on public claims and repository evidence. T
 | Integrations | API, webhooks, SCIM, Xendit | Incumbents have deeper named ecosystem integrations | Ship 2 high-value connectors, not 20 shallow ones |
 | Talent / succession / LMS | Broad and distinctive for a small-team wedge | Potential differentiator versus payroll-first tools | Package into a clear outcome |
 | Security and trust | Strong controls in code, limited external proof | Major enterprise objection | Produce trust center, pen-test summary, uptime evidence |
-| Customer proof | Public demo, no quantified customer case studies in baseline | Biggest sales/brand gap | Collect 5 referenceable design partners |
+| Customer proof | Public demo, no quantified customer case studies in baseline | Biggest sales/brand gap | Collect 5 referenceable early customers |
 
 ## 6. Battlecards
 
@@ -187,7 +187,7 @@ The current roadmap should be judged against one job: **“Help a growing Indone
 |---|---|---|---|
 | 0–4 weeks | Instrument activation funnel from signup → employee import → first approval → payroll preview | Competitive advantage is meaningless without usage evidence | Company-level funnel dashboard exists |
 | 0–4 weeks | Publish a trust center: architecture, data handling, backup, security controls, known conditional gates | Directly attacks incumbent trust gap | 10 buyer objections answered with evidence |
-| 1–3 months | Create a guided 14-day implementation path for 10–300 employee teams | Converts self-serve transparency into time-to-value | 5 design partners complete core workflow |
+| 1–3 months | Create a guided 14-day implementation path for 10–300 employee teams | Converts self-serve transparency into time-to-value | 5 early customers complete core workflow |
 | 1–3 months | Validate payroll and one attendance provider in staging + customer pilot | Table stakes must become proof | Signed acceptance record and reproducible test |
 | 1–3 months | Build only the top two integrations from customer interviews | Prevents ecosystem checklist chasing | Two integrations used weekly by pilot customers |
 | 3–12 months | Choose mobile strategy: excellent PWA/mobile web or native app | Employee adoption is a known incumbent advantage | Decision based on employee activation data |

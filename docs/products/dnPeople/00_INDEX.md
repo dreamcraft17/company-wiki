@@ -77,9 +77,9 @@
 | [docs/legal/SLA-SERVICE-LEVEL-AGREEMENT-TEMPLATE.md](./docs/legal/SLA-SERVICE-LEVEL-AGREEMENT-TEMPLATE.md) | Lampiran SLA kontrak pelanggan (draft) |
 | [docs/A11Y-TESTING.md](./docs/A11Y-TESTING.md) | WCAG 2.2 AA — Playwright + axe CI |
 | [docs/CHAOS-ENGINEERING.md](./docs/CHAOS-ENGINEERING.md) | Chaos engineering (VPS/PM2) |
-| [docs/GTM-IMPLEMENTATION-90-DAYS.md](./docs/GTM-IMPLEMENTATION-90-DAYS.md) | **GTM 90 hari** — design partner motion, north star, kill criteria |
+| [docs/GTM-IMPLEMENTATION-90-DAYS.md](./docs/GTM-IMPLEMENTATION-90-DAYS.md) | **GTM 90 hari** — early customer motion, north star, kill criteria |
 | [docs/GTM-ENGINEERING-STATUS.md](./docs/GTM-ENGINEERING-STATUS.md) | **GTM engineering 100%** — repo scope checklist |
-| [docs/GTM-EARLY-RELEASE-FEEDBACK-EMAIL-TEMPLATE.md](./docs/GTM-EARLY-RELEASE-FEEDBACK-EMAIL-TEMPLATE.md) | Template email feedback design partner (~2x/bulan) |
+| [docs/GTM-EARLY-RELEASE-FEEDBACK-EMAIL-TEMPLATE.md](./docs/GTM-EARLY-RELEASE-FEEDBACK-EMAIL-TEMPLATE.md) | Template email feedback early customer (~2x/bulan) |
 | [docs/research/product-market-reset-2026-10-02/2026-10-02_decision.md](./docs/research/product-market-reset-2026-10-02/2026-10-02_decision.md) | **PM/market reset** — freeze v16+, wedge retail/F&B, evidence pack |
 | [docs/DNPEOPLE-PANDUAN-BUSINESS-DEVELOPMENT.md](./docs/DNPEOPLE-PANDUAN-BUSINESS-DEVELOPMENT.md) | Panduan BD/sales (ICP, demo, handoff) — links GTM plan |
 | [docs/DNPEOPLE-BISNIS-FITUR-LAYANAN.md](./docs/DNPEOPLE-BISNIS-FITUR-LAYANAN.md) | Bisnis, paket, layanan, fitur per modul (rinci) |

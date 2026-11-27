@@ -1,4 +1,4 @@
-# Capacity Model — dnPeople Ops — Soft Launch (design partners)
+# Capacity Model — dnPeople Ops — Soft Launch (early customers)
 
 **Risk band:** CRITICAL
 

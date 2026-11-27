@@ -217,7 +217,7 @@ DN Tech Products
 | Brand | DnPeople |
 | Owner | Dozer (CEO + Tech Lead + PM) |
 | Company | DN Tech (PT. Dozer Napitupulu Technology) |
-| Status | **MVP 1–5 + PRD v5–v15.0** implemented · **Release v1.1.2** · **90-day GTM** (design partners, retail/F&B) · **PRD v16+ frozen** · DOKU live/default · `/admin/health` · plan catalog + **web traffic analytics** · legal **v1.2** · assistant **v17** (Gemini primary) · production [hris.dntech.id](https://hris.dntech.id) |
+| Status | **MVP 1–5 + PRD v5–v15.0** implemented · **Release v1.1.2** · **90-day GTM** (early customers, retail/F&B) · **PRD v16+ frozen** · DOKU live/default · `/admin/health` · plan catalog + **web traffic analytics** · legal **v1.2** · assistant **v17** (Gemini primary) · production [hris.dntech.id](https://hris.dntech.id) |
 | Positioning (locked 2026-11-27) | **Evidence + preview + multi-lokasi + hitung + payslip** · transfer gaji di bank/gateway customer · **no custody / no disbursement / no EWA** — [PAYROLL-TRUST-BOUNDARY](./products/dnPeople/docs/PAYROLL-TRUST-BOUNDARY.md) |
 | Target | **ICP (Oct 2026):** retail/F&B multi-outlet **50–300** HC · broader tiers remain in product |
 | Stack | Next.js 16 + Express 5 + Prisma 6 + PostgreSQL (Supabase) |
