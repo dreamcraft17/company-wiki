@@ -1,12 +1,14 @@
 # dnPeople — GTM Implementation (90 hari)
 
 > **Author:** Dozer  
-> **Date:** 2026-10-02  
-> **Evidence:** [research/product-market-reset-2026-10-02/2026-10-02_decision.md](research/product-market-reset-2026-10-02/2026-10-02_decision.md)
+> **Date:** 2026-11-27  
+> **Evidence:** [research/product-market-reset-2026-10-02/2026-10-02_decision.md](research/product-market-reset-2026-10-02/2026-10-02_decision.md) · [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md)
 
 ## Bottom line
 
-Stop treating dnPeople seperti produk matang. Treat sebagai **design partner program** untuk **retail/F&B multi-outlet (50–300 karyawan)** dengan satu demo workflow: **aturan pusat → override cabang → approval → payroll preview → evidence**.
+Stop treating dnPeople seperti produk matang. Treat sebagai **design partner program** untuk **retail/F&B multi-outlet (50–300 karyawan)** dengan satu demo workflow: **aturan pusat → override cabang → approval → payroll preview → evidence → payslip/export** (customer bayar via bank sendiri).
+
+**Positioning locked:** Evidence + preview + multi-lokasi + hitung + payslip — **bukan** custody / disbursement / EWA.
 
 ## North Star (company-level)
 
@@ -49,9 +51,9 @@ Instrument di **`/admin/analytics/north-star`** (+ export manual dari tabel ming
 
 ## Product freeze (until 2 pilots)
 
-- No v16 Module 4–8 (EWA, marketplace, benchmarking).
+- No v16 Module 4–8 (marketplace, benchmarking); **EWA / salary disbursement frozen** even after pilots until [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) gates.
 - No native app.
-- OK: retail/F&B **setup template**, activation metrics, trust page updates.
+- OK: retail/F&B **setup template**, activation metrics, trust page / FAQ updates (non-custodial payroll copy).
 
 ## Kill / pivot criteria (day 90)
 

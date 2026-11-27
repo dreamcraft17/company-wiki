@@ -11,14 +11,15 @@ review_cadence: monthly
 **Owner:** Dozer (CEO + Tech Lead)  
 **Company:** DN Tech (PT. Dozer Napitupulu Technology)  
 **Brand:** DnPeople  
-**UpdatedAt:** September 17, 2026
-**Status:** PRD v5–**v15.0** complete · **DOKU payment live + billing UI + grouped nav + logo3** (Sep 2026) · next = **PRD v16.0 Module 4**
+**UpdatedAt:** November 27, 2026
+**Status:** PRD v5–**v15.0** complete · **DOKU payment live + billing UI + grouped nav + logo3** (Sep 2026) · next = **PRD v16.0 Module 4** (frozen) · **payroll trust boundary locked**
 **Codebase:** ~96 pages · ~60 route modules · **129** models · **81** tests  
 **Production:** `https://hris.dntech.id` · API `https://api.hris.dntech.id`
 **Contact:** info@dntech.id  
 **Wiki mirror:** `company-wiki/docs/products/dnPeople/`
 
-> **Soft launch:** [RELEASE-READY.md](./RELEASE-READY.md) + [LAUNCH-GATE-CHECKLIST.md](./LAUNCH-GATE-CHECKLIST.md) · **GTM compliance (Oct 2026):** [GTM-SOFT-LAUNCH-COMPLIANCE-POSITIONING.md](./GTM-SOFT-LAUNCH-COMPLIANCE-POSITIONING.md)  
+> **Payroll positioning (locked):** [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) — evidence + preview + multi-lokasi + hitung + payslip; transfer di bank customer; no custody/EWA  
+> **Soft launch:** [RELEASE-READY.md](./RELEASE-READY.md) + [LAUNCH-GATE-CHECKLIST.md](./LAUNCH-GATE-CHECKLIST.md) · **GTM compliance:** [GTM-SOFT-LAUNCH-COMPLIANCE-POSITIONING.md](./GTM-SOFT-LAUNCH-COMPLIANCE-POSITIONING.md) · **Talenta incident capacity:** [research/talenta-incident-2026-11/2026-11-27_decision.md](./research/talenta-incident-2026-11/2026-11-27_decision.md)  
 > **Dasar PRD berikutnya:** [NEXT-PRD-BRIEF.md](./NEXT-PRD-BRIEF.md) · **Prep lengkap v16.0:** [PRD/dnpeople-prd-v16.0-prep-id.md](./PRD/dnpeople-prd-v16.0-prep-id.md)  
 > **Baseline panjang:** [CURRENT-IMPLEMENTATION.md](./CURRENT-IMPLEMENTATION.md) — next greenfield Module 4–8 → **v16.0**  
 > **Demo creds on UI:** ditampilkan by default (public sandbox **FREE** tier) — lihat [DEMO-ACCOUNTS.md](./DEMO-ACCOUNTS.md); sembunyikan dengan `NEXT_PUBLIC_SHOW_DEMO_CREDS=false`

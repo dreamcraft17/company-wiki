@@ -1,0 +1,13 @@
+{
+  "team_name": "dnPeople Ops — 20 paying tenants (payroll week)",
+  "demand": {
+    "tickets_per_day_p50": 18,
+    "tickets_per_day_p90": 45,
+    "tickets_per_day_p99": 110
+  },
+  "sla_target_minutes": 60,
+  "current_fte": 1.0,
+  "avg_handle_time_minutes": 30,
+  "shrinkage_pct": 22,
+  "working_hours_per_day": 8
+}

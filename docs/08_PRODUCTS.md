@@ -1,15 +1,15 @@
 # Product Portfolio
 
 > **Author:** Dozer  
-> **Date:** 2026-09-27
+> **Date:** 2026-11-27
 
-**Document Version**: 1.8  
-**Last Updated**: October 14, 2026  
+**Document Version**: 1.9  
+**Last Updated**: November 27, 2026  
 **Status**: Published  
 **Owner**: Dozer (CEO + Tech Lead + PM)  
 **Company**: DN Tech (PT. Dozer Napitupulu Technology)  
 **Brand**: DN Tech (DN Tech.id)  
-**UpdatedAt**: October 14, 2026
+**UpdatedAt**: November 27, 2026
 
 ---
 
@@ -218,16 +218,17 @@ DN Tech Products
 | Owner | Dozer (CEO + Tech Lead + PM) |
 | Company | DN Tech (PT. Dozer Napitupulu Technology) |
 | Status | **MVP 1–5 + PRD v5–v15.0** implemented · **Release v1.1.2** · **90-day GTM** (design partners, retail/F&B) · **PRD v16+ frozen** · DOKU live/default · `/admin/health` · plan catalog + **web traffic analytics** · legal **v1.2** · assistant **v17** (Gemini primary) · production [hris.dntech.id](https://hris.dntech.id) |
+| Positioning (locked 2026-11-27) | **Evidence + preview + multi-lokasi + hitung + payslip** · transfer gaji di bank/gateway customer · **no custody / no disbursement / no EWA** — [PAYROLL-TRUST-BOUNDARY](./products/dnPeople/docs/PAYROLL-TRUST-BOUNDARY.md) |
 | Target | **ICP (Oct 2026):** retail/F&B multi-outlet **50–300** HC · broader tiers remain in product |
 | Stack | Next.js 16 + Express 5 + Prisma 6 + PostgreSQL (Supabase) |
 | Codebase | **109** halaman · **63** route modules · **139** model Prisma · **223/223** tests · **16** a11y · HEAD `208fde2` |
 | Repository | `dnpeople` |
-| Docs | [→](./products/dnPeople/00_INDEX.md) · [GTM 90d](./products/dnPeople/docs/GTM-IMPLEMENTATION-90-DAYS.md) |
-| UpdatedAt | October 2, 2026 |
+| Docs | [→](./products/dnPeople/00_INDEX.md) · [GTM 90d](./products/dnPeople/docs/GTM-IMPLEMENTATION-90-DAYS.md) · [Trust boundary](./products/dnPeople/docs/PAYROLL-TRUST-BOUNDARY.md) |
+| UpdatedAt | November 27, 2026 |
 
 ### Fitur
 
-- **MVP 1:** Employee DB, org, absensi, cuti/izin, payroll (BPJS + PPh 21 + THR), dashboard, RBAC, audit
+- **MVP 1:** Employee DB, org, absensi, cuti/izin, payroll **calc** (BPJS + PPh 21 + THR) + payslip — *not* salary disbursement, dashboard, RBAC, audit
 - **MVP 2:** Shift/swap, lembur, klaim, pinjaman, geofence/WiFi, koreksi bulk, dokumen, kalender, approval inbox
 - **MVP 3:** ATS + careers, onboarding, performance/KPI, training, aset, offboarding, helpdesk, AI assistant
 - **MVP 4:** Multi-company, workflows, API keys/integrations, SSO+JIT, white-label, custom reports, AI docs/screening, row-level security

@@ -268,7 +268,7 @@ Auth: JWT httpOnly cookie **`dnpeople_session`** dan/atau Bearer (sessionStorage
 | LMS dasar | Done | Program + module, enroll (self/assigned), completion tracking, sertifikat otomatis, transcript |
 | 9-box matrix & succession planning | Not started | PRD v4 Module 3 — butuh data performance matang, roadmap Q4 2026 |
 | Internal career marketplace & rotation | Not started | PRD v4 Module 4 |
-| Earned wage access (EWA) | Not started | PRD v4 Module 5 — butuh partner bank |
+| Earned wage access (EWA) | **Frozen** | PRD v4 Module 5 — butuh partner bank + gate [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) (locked 2026-11-27: no custody/disbursement) |
 | Salary benchmarking | Not started | PRD v4 Module 6 — butuh sumber data market eksternal |
 | Industry-specific package (manufaktur/retail) | Not started | PRD v4 Module 7–8 |
 

@@ -1,0 +1,13 @@
+{
+  "team_name": "dnPeople Ops — Competitor outage inbound surge",
+  "demand": {
+    "tickets_per_day_p50": 25,
+    "tickets_per_day_p90": 80,
+    "tickets_per_day_p99": 160
+  },
+  "sla_target_minutes": 60,
+  "current_fte": 1.0,
+  "avg_handle_time_minutes": 20,
+  "shrinkage_pct": 30,
+  "working_hours_per_day": 8
+}

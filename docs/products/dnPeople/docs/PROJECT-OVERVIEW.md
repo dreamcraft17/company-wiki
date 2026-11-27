@@ -25,7 +25,7 @@ review_cadence: annual
 dnPeople adalah **HRIS multi-tenant** untuk startup, UMKM, dan perusahaan menengah Indonesia. Satu aplikasi web untuk:
 
 1. **Operasi HR** — karyawan, organisasi, dokumen, absensi, cuti, shift, approval  
-2. **Payroll lokal** — BPJS, PPh 21, payslip, bank/tax export  
+2. **Payroll lokal (non-custodial)** — BPJS, PPh 21, preview, evidence, payslip, bank/tax **export** (transfer tetap di bank customer; lihat [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md))  
 3. **Talent** — kompetensi, IDP, LMS, **9-box kalibrasi**, succession & readiness (PRD v13.0)  
 4. **Rekrutmen & siklus kerja** — ATS, onboarding, performance, training, offboarding, helpdesk  
 5. **Onboarding in-app** — Help menu, 5 interactive tutorials, knowledge base (PRD v14.0; no video library)  
@@ -65,7 +65,7 @@ Menjadi platform HRIS terpercaya yang mempermudah perusahaan Indonesia mengelola
 | v15.0 | Admin Console | Done |
 | Sep 2026 | DOKU payment, Legal ToS/PP, trial pay UX | Production live / done in repo |
 | **v16.0** | **Module 4 — Internal career marketplace** | **Next PRD** |
-| v17+ | EWA, salary bench, verticals (Modules 5–8) | Roadmap |
+| v17+ | EWA / salary bench / verticals (Modules 5–8) | **Frozen** — EWA/disbursement butuh gate [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) |
 
 ## Struktur repo
 

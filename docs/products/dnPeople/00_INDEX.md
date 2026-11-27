@@ -1,19 +1,20 @@
 # dnPeople HRIS — Documentation Index
 
 > **Author:** Dozer  
-> **Date:** 2026-10-02
+> **Date:** 2026-11-27
 
 **Product**: dnPeople — Human Resource Information System  
 **Repository**: `dnpeople` → [github.com/dreamcraft17/dnpeople](https://github.com/dreamcraft17/dnpeople)  
-**Status**: MVP 1–5 + PRD v5–**v15.0** shipped · **Release v1.1.2** · **GTM engineering shipped** (north star admin, WhatsApp motion, checklist, design-partner onboarding) · **freeze PRD v16+** until 2 pilots · ops gates Conditional · **0 paying clients** (Oct 2026)  
+**Status**: MVP 1–5 + PRD v5–**v15.0** shipped · **Release v1.1.2** · **GTM engineering shipped** · **freeze PRD v16+** until 2 pilots · **payroll trust boundary locked** (non-custodial) · ops gates Conditional  
 **Owner**: Dozer (CEO + Tech Lead + PM)  
 **Company**: DN Tech (PT. Dozer Napitupulu Technology)  
 **Brand**: DnPeople  
-**UpdatedAt**: October 2, 2026  
+**UpdatedAt**: November 27, 2026  
 **Spec Version**: PRD/SRS/SDD v3.1 + PRD v4–**v15.0** / v11.1 / v17 assistant · next product PRD **v16.0 frozen** (GTM gate)  
 **Codebase**: **109** frontend pages · **63** backend route modules · **139** Prisma models · **223/223** tests · **16** a11y (Playwright + axe)  
 **HEAD**: `dnpeople` main · **`208fde2`** (GTM north star + marketing leads + full motion) · tag **[v1.1.2](https://github.com/dreamcraft17/dnpeople/releases/tag/v1.1.2)**
 
+> **Payroll positioning (locked):** [docs/PAYROLL-TRUST-BOUNDARY.md](./docs/PAYROLL-TRUST-BOUNDARY.md) — Evidence + preview + multi-lokasi + hitung + payslip; transfer di bank customer; no custody / disbursement / EWA  
 > **Soft launch:** [docs/RELEASE-READY.md](./docs/RELEASE-READY.md) · [docs/LAUNCH-GATE-CHECKLIST.md](./docs/LAUNCH-GATE-CHECKLIST.md)  
 > **Baseline:** [docs/CURRENT-IMPLEMENTATION.md](./docs/CURRENT-IMPLEMENTATION.md) — product PRD **v16.0** on hold until GTM pilots · [docs/GTM-IMPLEMENTATION-90-DAYS.md](./docs/GTM-IMPLEMENTATION-90-DAYS.md)  
 > **Demo accounts:** [docs/DEMO-ACCOUNTS.md](./docs/DEMO-ACCOUNTS.md) — public demo sandbox **FREE** tier  

@@ -17,11 +17,16 @@ review_cadence: quarterly
 
 dnPeople should not compete as a smaller checklist clone of Mekari Talenta. The strongest near-term position is:
 
-> **The transparent, self-serve Indonesian HRIS for growing teams that want core HR, payroll, attendance, talent, and tenant controls without an opaque sales-led buying process.**
+> **The transparent, self-serve Indonesian HRIS for growing teams that want core HR, attendance, talent, tenant controls — and payroll as evidence + preview + calculation + payslip (customer-owned bank transfer), without an opaque sales-led buying process.**
 
-This position is credible in the repository because dnPeople already has a public FREE tier, explicit headcount limits, tier-gated navigation, Indonesian payroll features, **DOKU production billing**, HR workflows, talent matrix, an admin console, API/SCIM, and a public demo. It is not yet credible enough for enterprise displacement because public proof, mobile parity, integrations, security assurance, and production/UAT evidence remain weaker than the leading incumbent's claims.
+### Amendment 2026-11-27 (post–Mekari Talenta incident)
 
-**Verdict:** 🟡 **SHARPEN** the market wedge before broadening the roadmap.
+**Locked:** Evidence + preview + multi-lokasi + software hitung + payslip. **No** payroll custody, **no** disbursement, **no** EWA until gates in [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md).  
+See [research/talenta-incident-2026-11/2026-11-27_decision.md](./research/talenta-incident-2026-11/2026-11-27_decision.md).
+
+This position is credible in the repository because dnPeople already has a public FREE tier, explicit headcount limits, tier-gated navigation, Indonesian payroll features, **DOKU production billing** (subscription, not salary payout), HR workflows, talent matrix, an admin console, API/SCIM, and a public demo. It is not yet credible enough for enterprise displacement because public proof, mobile parity, integrations, security assurance, and production/UAT evidence remain weaker than the leading incumbent's claims.
+
+**Verdict:** 🟡 **SHARPEN** the market wedge before broadening the roadmap — and keep payroll **non-custodial**.
 
 ## Founder-mode routing
 

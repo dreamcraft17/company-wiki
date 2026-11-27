@@ -17,8 +17,9 @@ review_cadence: annual
 | **Production** | App [hris.dntech.id](https://hris.dntech.id) · API [api.hris.dntech.id](https://api.hris.dntech.id) |
 | **Marketing** | [dnpeople.id](https://dnpeople.id) (DNS go-live conditional) |
 | **Kontak** | info@dntech.id |
-| **Diperbarui** | 13 September 2026 |
+| **Diperbarui** | 27 November 2026 |
 | **Repo** | `dnpeople/` — Express + Next.js (bukan `ERP/` NestJS) |
+| **Payroll positioning** | Evidence + preview + multi-lokasi + hitung + payslip · transfer di bank customer · [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) |
 
 > Dokumen ini merangkum **apa itu dnPeople**, **untuk siapa**, **fitur per paket**, **billing/admin**, dan **cara deploy** dalam satu file. Detail teknis panjang tetap di dokumen terpisah (lihat §12).
 
@@ -28,9 +29,11 @@ review_cadence: annual
 
 **dnPeople** adalah HRIS **multi-tenant** untuk startup, UMKM, dan perusahaan menengah di **Indonesia**. Satu platform web untuk mengelola siklus SDM:
 
-- **Rekrutmen → onboarding → operasi harian → payroll → talent → offboarding**
+- **Rekrutmen → onboarding → operasi harian → payroll (hitung/preview/evidence/payslip) → talent → offboarding**
 - Compliance lokal: **BPJS, PPh 21, UU PDP**
 - Paket berlangganan transparan: **Gratis → Starter → Professional → Business → Enterprise**
+
+**Payroll trust boundary (locked 2026-11-27):** dnPeople menghitung, preview, audit, dan mencetak/export payslip. **Pencairan gaji ke rekening karyawan tetap di bank / gateway / bureau milik customer** — bukan custody, bukan disbursement, bukan EWA. Lihat [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md).
 
 Setiap **perusahaan (tenant)** punya data terisolasi. Satu instalasi platform melayani banyak customer; tim **DN Tech** mengoperasikan platform lewat **Vendor Admin Console** (`/admin`).
 

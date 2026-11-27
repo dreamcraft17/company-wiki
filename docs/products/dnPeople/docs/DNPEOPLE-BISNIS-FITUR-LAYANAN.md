@@ -31,8 +31,11 @@ Dokumen ini menjelaskan **model bisnis**, **siapa yang dilayani**, **paket & lay
 | **Kontak** | info@dntech.id · sales: sales@dntech.id (kebijakan support) |
 | **Release** | Tag **v1.1.0** · PRD v5–**v15.0** + v13 talent + v14 tutorial + v17 assistant di repo |
 | **Bukan** | Repo `ERP/` (DN People ERP NestJS). dnPeople = Express + Next.js |
+| **Payroll positioning (locked 2026-11-27)** | Evidence + preview + multi-lokasi + hitung + payslip · transfer di bank customer · [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) |
 
 **Visi (dari project overview):** platform HRIS untuk perusahaan Indonesia mengelola SDM digital — recruitment sampai offboarding — dengan compliance lokal (UU PDP, PPh 21, BPJS) dan jalur upgrade paket yang transparan.
+
+**Payroll trust:** dnPeople **menghitung & membuktikan** slip; **tidak** menahan / mencairkan gaji karyawan (bukan custody, bukan EWA).
 
 **Snapshot codebase (wiki 9 Sep 2026):** ~96 halaman frontend · ~60 modul route · **130** model Prisma · **161** unit tests (angka di README produk bisa berbeda snapshot; verifikasi `npm test` sebelum kutip ke pihak luar).
 
@@ -44,7 +47,7 @@ Dokumen ini menjelaskan **model bisnis**, **siapa yang dilayani**, **paket & lay
 |------------|----------------|
 | Data karyawan di Excel/WhatsApp | Master karyawan, org, dokumen, kebijakan, pengumuman |
 | Absensi & cuti sulit diaudit | Clock-in (GPS/QR/WiFi/manual), shift, koreksi, leave, approval inbox |
-| Payroll & pajak manual | Payroll Indonesia: BPJS, PPh 21, slip PDF, export bank/pajak (bukan transfer bank / e-filing DJP) |
+| Payroll & pajak manual | Hitung BPJS/PPh 21 + preview + evidence + slip PDF + export untuk bank/pajak customer (**bukan** custody/disbursement/EWA; bukan e-filing DJP) |
 | Rekrutmen terpisah dari HRIS | ATS + portal `/careers` + offer digital + onboarding |
 | Talent & suksesi informal | Kompetensi, IDP, LMS, **9-box**, succession |
 | User bingung | Help, 5 tutorial interaktif, knowledge base (tanpa video library) |

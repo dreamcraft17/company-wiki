@@ -43,9 +43,9 @@ Cocok:
 
 Kurang cocok (atau Enterprise custom + UAT panjang):
 
-- Butuh transfer gaji otomatis ke bank, e-filing DJP/BPJS, atau ledger akuntansi named — **belum ada**
+- Butuh transfer gaji otomatis / custody / EWA ke rekening karyawan, e-filing DJP/BPJS, atau ledger akuntansi named — **out of scope / frozen** (lihat [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md))
 - Native iOS/Android — produk **mobile-first web**
-- Marketplace karier internal, EWA, salary bench eksternal — **roadmap v16+**
+- Marketplace karier internal, salary bench eksternal — **roadmap v16+** (EWA frozen terpisah)
 - SILO database dedicated tanpa komitmen ops
 
 Email beta (template Jul 2026) menyebut SME **50–300** karyawan — itu rentang **STARTER–PROFESSIONAL**, bukan FREE (max 30).
@@ -54,14 +54,17 @@ Email beta (template Jul 2026) menyebut SME **50–300** karyawan — itu rentan
 
 ## 3. Pesan yang boleh dipakai
 
-**Satu kalimat:** HRIS multi-tenant untuk SME Indonesia — karyawan, absensi, cuti, payroll BPJS/PPh 21, rekrutmen, talent (9-box), dengan paket Gratis → Enterprise.
+**Satu kalimat:** HRIS multi-tenant untuk SME Indonesia — karyawan, absensi, cuti, **payroll (hitung + preview + evidence + payslip)**, rekrutmen, talent (9-box); transfer gaji tetap di bank customer.
+
+**Positioning locked:** Evidence + preview + multi-lokasi + software hitung + cetak payslip — **bukan** “kami cairkan gaji”.
 
 **Proof live:** demo di `hris.dntech.id` (sandbox FREE, nav jujur). Kredensial publik: [DEMO-ACCOUNTS.md](./DEMO-ACCOUNTS.md) (tampil di `/login`, `/demo`, `/welcome` kecuali `NEXT_PUBLIC_SHOW_DEMO_CREDS=false`).
 
 **Jangan katakan:**
 
+- “Kami cairkan / ampung / transfer gaji karyawan” atau “EWA / gaji di depan”
 - “Sudah go-live penuh di dnpeople.id” — DNS Conditional
-- “Payment production sudah E2E” — **DOKU live**; jangan menyamakan status ini dengan gateway alternatif
+- “Payment production sudah E2E” — **DOKU live** untuk **subscription** tenant; jangan menyamakan dengan payout gaji
 - “Ada app store Android/iOS”
 - “Kami setor pajak/BPJS ke pemerintah”
 - Fitur **Conditional** (SSO IdP, SMTP, biometric, LLM) tanpa menyebut syarat

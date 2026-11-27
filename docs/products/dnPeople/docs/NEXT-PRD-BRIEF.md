@@ -112,12 +112,12 @@ Detail: [LAUNCH-GATE-CHECKLIST.md](./LAUNCH-GATE-CHECKLIST.md) · penilaian ~68%
 |-----------|--------|--------|
 | **P0** | **v4 Mod 4** | Internal career marketplace — post, apply, HR pipeline |
 | **P1** | Mod 4.2 + v16.1 | Rotation programs, succession link |
-| **P2** | Mod 5–8 | EWA, salary bench, verticals |
+| **P2** | Mod 5–8 | Salary bench, verticals — **EWA / disbursement frozen** sampai gate [PAYROLL-TRUST-BOUNDARY.md](./PAYROLL-TRUST-BOUNDARY.md) |
 
 **Draft lengkap:** user stories CM-1…CM-52, data model, API sketch, open questions → [prep doc §5–§14](./PRD/dnpeople-prd-v16.0-prep-id.md).
 
 ### Out of scope kecuali PRD eksplisit
-Full legal CMS · video library · Midtrans · Xendit payouts · native mobile · payroll rewrite · marketing landing rewrite
+Full legal CMS · video library · Midtrans · Xendit **salary** payouts · native mobile · payroll rewrite · marketing landing rewrite · **payroll custody / EWA / employee disbursement** (locked out — trust boundary 2026-11-27)
 
 ---
 

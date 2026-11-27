@@ -1,0 +1,13 @@
+{
+  "team_name": "dnPeople Ops — Soft Launch (design partners)",
+  "demand": {
+    "tickets_per_day_p50": 4,
+    "tickets_per_day_p90": 12,
+    "tickets_per_day_p99": 40
+  },
+  "sla_target_minutes": 120,
+  "current_fte": 1.0,
+  "avg_handle_time_minutes": 25,
+  "shrinkage_pct": 30,
+  "working_hours_per_day": 8
+}

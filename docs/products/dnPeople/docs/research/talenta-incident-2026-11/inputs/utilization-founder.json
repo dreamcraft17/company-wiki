@@ -1,0 +1,12 @@
+{
+  "team_members": [
+    {
+      "name": "Dozer",
+      "role": "Founder / CEO+Tech+Ops",
+      "utilization_pct": 92,
+      "handles_count": 40,
+      "hours_billable": 55,
+      "hours_capacity": 40
+    }
+  ]
+}

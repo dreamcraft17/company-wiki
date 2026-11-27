@@ -1,0 +1,13 @@
+{
+  "team_name": "dnPeople Ops + CS",
+  "current_fte": 1.0,
+  "target_fte_end_of_year": 4.0,
+  "ramp_time_weeks": 10,
+  "attrition_rate_annual_pct": 20,
+  "growth_assumption_qoq_pct": 25,
+  "hiring_constraints": {
+    "max_hires_per_quarter": 2,
+    "current_managers": 0,
+    "span_of_control_trigger": 7
+  }
+}
