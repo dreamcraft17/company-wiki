@@ -253,7 +253,7 @@ Lengkap: [docs/DEMO-ACCOUNTS.md](./docs/DEMO-ACCOUNTS.md)
 
 | Dokumen | Isi |
 |---------|-----|
-| [CHANGELOG.md](./docs/CHANGELOG.md) | Riwayat release (**v1.1.1** latest entry; `v1.1.2` git tag pending changelog entry) |
+| [CHANGELOG.md](./docs/CHANGELOG.md) | Riwayat release (**v1.1.2** latest entry; v1.1.1 security/audit batch before it) |
 | [NEXT-PRD-BRIEF.md](./docs/NEXT-PRD-BRIEF.md) | Brief PRD v16.0 (1 halaman) |
 | [PRD v16 prep](./docs/PRD/dnpeople-prd-v16.0-prep-id.md) | Persiapan Module 4 career marketplace |
 | [FEATURE-CATALOG.md](./docs/FEATURE-CATALOG.md) | Daftar fitur Available / Conditional / Roadmap |

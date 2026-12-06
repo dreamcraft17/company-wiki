@@ -71,7 +71,7 @@
 | [docs/DEMO-ACCOUNTS.md](./docs/DEMO-ACCOUNTS.md) | Akun demo seed (FREE tier) |
 | [docs/LAUNCH-GATE-CHECKLIST.md](./docs/LAUNCH-GATE-CHECKLIST.md) | Go/no-go Agustus 2026 |
 | [docs/SLA-COMMITMENT-RPO-RTO.md](./docs/SLA-COMMITMENT-RPO-RTO.md) | RPO/RTO commitments |
-| [docs/CHANGELOG.md](./docs/CHANGELOG.md) | Riwayat versi (**v1.1.1** + Unreleased Sep 2026; counts in Unreleased may lag `npm test`) |
+| [docs/CHANGELOG.md](./docs/CHANGELOG.md) | Riwayat versi (**v1.1.2** + Unreleased Sep 2026; counts in Unreleased may lag `npm test`) |
 | [docs/legal/PRIVACY-POLICY.md](./docs/legal/PRIVACY-POLICY.md) | Kebijakan privasi (ringkas; teks halaman di `legal2/`) |
 | [docs/legal/TERMS-OF-SERVICE.md](./docs/legal/TERMS-OF-SERVICE.md) | Syarat layanan (ringkas; teks halaman di `legal2/`) |
 | [docs/legal/SLA-SERVICE-LEVEL-AGREEMENT-TEMPLATE.md](./docs/legal/SLA-SERVICE-LEVEL-AGREEMENT-TEMPLATE.md) | Lampiran SLA kontrak pelanggan (draft) |

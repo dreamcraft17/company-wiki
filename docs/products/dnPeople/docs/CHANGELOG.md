@@ -2,7 +2,7 @@
 owner: Dozer
 status: review-required
 canonical: false
-last_reviewed: 2026-09-23
+last_reviewed: 2026-12-06
 review_cadence: annual
 ---
 
@@ -10,29 +10,40 @@ review_cadence: annual
 
 Format mengikuti [Keep a Changelog](https://keepachangelog.com/).
 
-SemVer: **1.1.0 → 1.1.1** (patch — `fix(security)` payment concurrency + P0 audit; unreleased P1 dual-gateway billing)
+SemVer: **1.1.1 → 1.1.2** (patch — P1 dual-gateway billing sync and checkout paths; Unreleased: legal v1.1/v1.2, HR assistant v17)
+
+**Author:** Dozer
 
 ---
 
 ## [Unreleased]
 
 ### Added
+- HR assistant v17: Prisma fact tools, FAQ/policy lexical RAG, citations, ASK audit
+- Legal ToS/PP **v1.1** (UU 27/2022, UU ITE / UU 1/2024) + sticky left table of contents on `/legal/*`
+- Legal ToS/PP **v1.2**: AI Assistant processing, provider/sub-processor disclosure, human review, and no automated employment decisions
+
+### Notes
+- **161** unit tests pass (`npm test` in backend, includes selected frontend lib tests)
+- Production legal pages need `npm run db:seed:legal` to publish v1.2 and trigger re-acceptance for the major legal change
+
+---
+
+## [1.1.2] — 2026-08-23
+
+### Added
 - Midtrans-aware `syncPaymentByOrderId` (return-url reconcile for SNAP, not only Xendit hosted checkout)
 - `paymentSync.ts` helper + unit tests (`resolvePaymentSyncGateway`, gateway invoice detection)
 - Public invoice pay page: Midtrans SNAP modal via `SnapCheckout` (parity with `/billing`)
 - Ops docs: [SLO.md](./SLO.md), [ADR 0001 dual payment gateway](./adr/0001-dual-payment-gateway.md), [CTO + focused-fix assessment](./CTO-FOCUSED-FIX-ASSESSMENT.md)
-- HR assistant v17: Prisma fact tools, FAQ/policy lexical RAG, citations, ASK audit
-- Legal ToS/PP **v1.1** (UU 27/2022, UU ITE / UU 1/2024) + sticky left table of contents on `/legal/*`
-- Legal ToS/PP **v1.2**: AI Assistant processing, provider/sub-processor disclosure, human review, and no automated employment decisions
 
 ### Changed
 - `initiatePayment({ provider })` — explicit Xendit/Midtrans override for subscription billing API
 - Admin Revenue & Billing: gateway-paid invoices link to **Payment Management** for refunds (not broken invoice refund modal)
 
 ### Notes
-- **161** unit tests pass (`npm test` in backend, includes selected frontend lib tests)
+- **128** backend unit tests pass after P1 billing hardening
 - Deploy migration `20260822100000_payment_pending_unique` if not yet applied on VPS
-- Production legal pages need `npm run db:seed:legal` to publish v1.2 and trigger re-acceptance for the major legal change
 - Agent harness verified P1 locally (`.agent-harness/state.json` — internal)
 
 ---
